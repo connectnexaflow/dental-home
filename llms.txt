@@ -8,7 +8,7 @@ Dental Home is one of the few clinics in Kanpur led by a qualified Oral & Maxill
 
 - [Home](https://www.dentalclinickanpur.com/): Introduces Dental Home, Dr. Ankur Rathaur, the clinic's Kakadeo location, core service highlights, doctor profile, and patient ratings.
 - [Services](https://www.dentalclinickanpur.com/service.html): Full list of services — dental implants, root canal treatment, teeth scaling & polishing, smile designing, teeth whitening, braces & aligners, wisdom tooth removal, oral cancer screening, full mouth rehabilitation, crowns & bridges, dentures, cosmetic dentistry — plus a dedicated maxillofacial surgery section covering impacted teeth, facial trauma, jaw fractures, cysts/tumours, orthognathic jaw correction, surgical implant placement, and oral pathology/biopsy.
-- [Gallery](https://www.dentalclinickanpur.com/gallery.html): Photos of the clinic layout, treatment room, and equipment (currently placeholder images pending real clinic photos).
+- [Gallery](https://www.dentalclinickanpur.com/gallery/): Photos of the clinic layout, treatment room, and equipment (currently placeholder images pending real clinic photos).
 - [Blog](https://www.dentalclinickanpur.com/blog.html): Dental care tips and oral health advice; first article is in progress.
 
 ## Key Information
